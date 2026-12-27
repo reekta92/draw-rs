@@ -1,0 +1,14 @@
+[package]
+name = "draw-rs-engine"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90.0"
+license = "GPL-3.0-only"
+repository = "https://github.com/reekta92/draw-rs"
+description = "Draw document codec, affine geometry and item operations"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1.8", features = ["v4"] }
+unicode-width = "0.2"

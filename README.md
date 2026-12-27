@@ -1,5 +1,7 @@
 # draw-rs
 
+`draw-rs-engine` exposes `state`, `geometry` and `decode_v2` without a terminal. Use `decode_v2` to reject legacy input rather than converting it. The standalone reader retains its migration behavior.
+
 Terminal drawing library and standalone application, extracted from
 [clin-rs](https://github.com/reekta92/clin-rs), revision `1e5710f3`.
 Copyright 2026 clin-rs contributors. Licensed GPL-3.0-only; see LICENSE.

@@ -15,7 +15,11 @@ name = "draw"
 name = "draw"
 path = "src/main.rs"
 
+[workspace]
+members = ["engine"]
+
 [dependencies]
+draw-rs-engine = { version = "0.1.0", path = "engine" }
 anyhow = "1.0"
 crossterm = "0.29"
 ratatui = "0.30"

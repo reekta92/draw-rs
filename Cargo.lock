@@ -316,11 +316,22 @@ version = "0.1.5"
 dependencies = [
  "anyhow",
  "crossterm",
+ "draw-rs-engine",
  "ratatui",
  "ratatui-textarea",
  "serde",
  "serde_json",
  "tempfile",
+ "unicode-width",
+ "uuid",
+]
+
+[[package]]
+name = "draw-rs-engine"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
  "unicode-width",
  "uuid",
 ]
